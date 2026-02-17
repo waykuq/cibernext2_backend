@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: mcsv-inf-discoveryserver
+
+
+eureka:
+  client:
+    fetchRegistry: false
+    registerWithEureka: false
+  instance:
+    hostname: localhost
+    preferIpAddress: true
+    leaseExpirationDurationInSeconds: 2
+    leaseRenewalIntervalInSeconds: 2
+  server:
+    responseCacheUpdateIntervalMs: 5
